@@ -1,0 +1,4 @@
+Snapshot,Total Nodes,Number of WCCs,Largest WCC Size,Largest WCC Percentage,Nodes Outside Largest WCC
+Gnutella04,10876,1,10876,100.0,0
+Gnutella24,26518,11,26498,99.92457953088469,20
+Gnutella31,62586,12,62561,99.96005496436902,25

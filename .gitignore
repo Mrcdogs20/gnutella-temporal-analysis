@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Locally downloaded and processed SNAP datasets
+datasets/original/*.txt
+datasets/original/*.gz
+datasets/processed/*.csv
+
+# macOS metadata
+.DS_Store

@@ -1,0 +1,4 @@
+Snapshot,Degree Threshold,Original Nodes,Original Edges,Filtered Nodes,Filtered Edges,Nodes Retained Percentage,Edges Retained Percentage
+Gnutella04,20,10876,39994,392,616,3.604266274365576,1.5402310346551982
+Gnutella24,20,26518,65369,376,297,1.4179048193679764,0.4543438021080329
+Gnutella31,20,62586,147892,1276,2294,2.0387946186047996,1.5511319070673193
